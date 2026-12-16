@@ -9,7 +9,6 @@ compare_page = st.Page("pages/compare.py", title="Multiple")
 clean_page = st.Page("pages/clean.py", title="Clean")
 model_page = st.Page("pages/model.py", title="Model")
 about_page = st.Page("pages/about.py", title="About")
-analyze_page = st.Page("pages/analyze.py", title="Analyze")
 
 # 2. Initialize st.navigation with position="hidden"
 pg = st.navigation(
@@ -214,7 +213,6 @@ with st.container(key="navbar", horizontal=True):
     with st.popover("Analyze"):
         st.page_link(metabolite_page, label="Single")
         st.page_link(compare_page, label="Multiple")
-        st.page_link(analyze_page, label="Analyze")
 
     with st.popover("Model"):
         st.page_link(clean_page, label="Clean")
