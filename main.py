@@ -12,7 +12,7 @@ about_page = st.Page("pages/about.py", title="About")
 
 # 2. Initialize st.navigation with position="hidden"
 pg = st.navigation(
-    [home_page, metabolite_page, compare_page, clean_page, model_page, about_page, analyze_page],
+    [home_page, metabolite_page, compare_page, clean_page, model_page, about_page],
     position="hidden",
 )
 
