@@ -20,9 +20,6 @@ pg = st.navigation(
 # 3. Custom CSS
 st.markdown("""
     <style>
-        header[data-testid="stHeader"] {
-            display: none !important;
-        }
         /* Hides the top-right toolbar (Fork, GitHub, Edit/Pen, and menu icons) */
         div[data-testid="stToolbar"] {
             display: none !important;
