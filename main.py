@@ -20,6 +20,17 @@ pg = st.navigation(
 # 3. Custom CSS
 st.markdown("""
     <style>
+        /* Hides the top-right toolbar (Fork, GitHub, Edit/Pen, and menu icons) */
+        div[data-testid="stToolbar"] {
+            display: none !important;
+        }
+        
+        /* Hides the bottom-right Streamlit Cloud viewer badge if present */
+        .viewerBadge_container__1QSob,
+        .styles_viewerBadge__1yB5_,
+        [data-testid="manage-app-button"] {
+            display: none !important;
+        }
         /* Hide Deploy button and top decoration line */
         [data-testid="stAppDeployButton"],
         [data-testid="stDecoration"] {
